@@ -1,0 +1,13 @@
+# 当找不到 compile_commands.json 时，clangd 会使用以下配置（Fallback 模式）
+CompileFlags:
+  # 可以添加一些最基本的编译参数来减少无谓的错误
+  Add: 
+    - -std=c++17
+    - -x
+    - c++
+    - -I./include
+    # -I./src  # 可以添加其他必要的头文件路径
+
+# 关键：在 Fallback 模式下，抑制所有错误和警告提示
+Diagnostics: 
+  Suppress: "*"

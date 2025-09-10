@@ -1,0 +1,17 @@
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/lib/rm_armor_detector/detector_node
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/launch/detect.launch.py
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/ament_index/resource_index/package_run_dependencies/rm_armor_detector
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/ament_index/resource_index/parent_prefix_path/rm_armor_detector
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/environment/ament_prefix_path.sh
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/environment/ament_prefix_path.dsv
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/environment/path.sh
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/environment/path.dsv
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/local_setup.bash
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/local_setup.sh
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/local_setup.zsh
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/local_setup.dsv
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/package.dsv
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/ament_index/resource_index/packages/rm_armor_detector
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/cmake/rm_armor_detectorConfig.cmake
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/cmake/rm_armor_detectorConfig-version.cmake
+/home/eeeee/ros2_ws_2/install/rm_armor_detector/share/rm_armor_detector/package.xml

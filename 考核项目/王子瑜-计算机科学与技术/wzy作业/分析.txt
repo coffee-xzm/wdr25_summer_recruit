@@ -1,0 +1,176 @@
+detector.cpp分析
+detect函数：
+std::vector<Armor> Detector::detect(const cv::Mat & input)
+{
+  binary_img = preprocessImage(input);       // 1. 图像预处理
+  lights_ = findLights(input, binary_img);   // 2. 灯条检测
+  armors_ = matchLights(lights_);            // 3. 灯条配对
+
+  if (!armors_.empty()) {                    // 4. 装甲板数字分类
+    classifier->extractNumbers(input, armors_);  // 提取数字ROI
+    classifier->classify(armors_);               // 数字分类）
+  }
+
+  return armors_;  // 返回检测到的装甲板列表
+}
+在detect方法中调用每个需要的函数
+preprocessImage函数：
+cv::Mat Detector::preprocessImage(const cv::Mat & rgb_img)
+{
+  cv::Mat gray_img;
+  cv::cvtColor(rgb_img, gray_img, cv::COLOR_RGB2GRAY);  // 1. RGB转灰度图
+
+  cv::Mat binary_img;
+  cv::threshold(gray_img, binary_img, binary_thres, 255, cv::THRESH_BINARY);  // 2. 二值化
+
+  return binary_img;
+}
+转灰度图，分离目标和背景
+findlights函数：
+std::vector<Light> Detector::findLights(const cv::Mat & rgb_img, const cv::Mat & binary_img)
+{
+  // 1. 提取轮廓
+  vector<vector<cv::Point>> contours;
+  vector<cv::Vec4i> hierarchy;
+  cv::findContours(binary_img, contours, hierarchy, cv::RETR_EXTERNAL, cv::CHAIN_APPROX_SIMPLE);
+
+  vector<Light> lights;
+  this->debug_lights.data.clear();  // 清空调试信息
+
+  // 2. 遍历每个轮廓，筛选灯条
+  for (const auto & contour : contours) {
+    if (contour.size() < 5) continue;  // 轮廓点数过少（小于5），无法拟合椭圆/矩形，跳过
+
+    // 3. 计算轮廓的最小外接矩形
+    auto r_rect = cv::minAreaRect(contour);
+    auto light = Light(r_rect);  // 从最小外接矩形构造Light对象（隐含计算top/bottom/width/length等）
+
+    // 4. 筛选符合灯条参数的轮廓（调用isLight()判断）
+    if (isLight(light)) {
+      auto rect = light.boundingRect();  // 灯条的轴对齐 bounding box（避免越界）
+      if (0 <= rect.x && rect.x+rect.width <= rgb_img.cols && 0 <= rect.y && rect.y+rect.height <= rgb_img.rows) {
+        // 5. 计算灯条颜色（通过ROI内像素的R/B通道总和判断）
+        int sum_r = 0, sum_b = 0;
+        auto roi = rgb_img(rect);  // 提取灯条的ROI区域
+        for (int i = 0; i < roi.rows; i++) {
+          for (int j = 0; j < roi.cols; j++) {
+            // 判断像素是否在轮廓内            if (cv::pointPolygonTest(contour, cv::Point2f(j+rect.x, i+rect.y), false) >= 0) {
+              sum_r += roi.at<cv::Vec3b>(i, j)[0];  // BGR图像
+              sum_b += roi.at<cv::Vec3b>(i, j)[2];
+            }
+          }
+        }
+        light.color = sum_r > sum_b ? RED : BLUE;  // R通道总和大则为红色，反之蓝色
+        lights.emplace_back(light);  // 加入灯条列表
+      }
+    }
+  }
+  return lights;
+}
+islight函数：
+bool Detector::isLight(const Light & light)
+{
+  float ratio = light.width / light.length;  // 灯条宽长比
+  bool ratio_ok = l.min_ratio < ratio && ratio < l.max_ratio;  // 宽长比是否在合理范围
+
+  bool angle_ok = light.tilt_angle < l.max_angle;  // 倾斜角是否过大
+
+  bool is_light = ratio_ok && angle_ok;  // 同时满足则为有效灯条
+
+  // 填充调试信息（用于可视化调试，如显示灯条中心、宽长比）
+  auto_aim_interfaces::msg::DebugLight light_data;
+  light_data.center_x = light.center.x;
+  light_data.ratio = ratio;
+  light_data.angle = light.tilt_angle;
+  light_data.is_light = is_light;
+  this->debug_lights.data.emplace_back(light_data);
+
+  return is_light;
+}
+matchlights函数：
+std::vector<Armor> Detector::matchLights(const std::vector<Light> & lights)
+{
+  std::vector<Armor> armors;
+  this->debug_armors.data.clear();  // 清空调试信息
+
+  // 1. 两两遍历灯条（避免重复配对：light_1 < light_2）
+  for (auto light_1 = lights.begin(); light_1 != lights.end(); light_1++) {
+    for (auto light_2 = light_1 + 1; light_2 != lights.end(); light_2++) {
+      // 2. 筛选颜色：仅配对与目标颜色一致的灯条
+      if (light_1->color != detect_color || light_2->color != detect_color) continue;
+
+      // 3. 排除中间有其他灯条的配对）
+      if (containLight(*light_1, *light_2, lights)) continue;
+
+      // 4. 判断配对是否为有效装甲板（调用isArmor()）
+      auto type = isArmor(*light_1, *light_2);
+      if (type != ArmorType::INVALID) {
+        auto armor = Armor(*light_1, *light_2);  // 构造装甲板对象
+        armor.type = type;  // 标记装甲板类型（大/小）
+        armors.emplace_back(armor);
+      }
+    }
+  }
+  return armors;
+}
+目的是选出符合装甲版特征的那对灯条
+isarmor函数：
+ArmorType Detector::isArmor(const Light & light_1, const Light & light_2)
+{
+  // 1. 灯条长度一致性：两个灯条的长度比（避免一长一短的无效配对）
+  float light_length_ratio = light_1.length < light_2.length ? light_1.length/light_2.length : light_2.length/light_1.length;
+  bool light_ratio_ok = light_length_ratio > a.min_light_ratio;  // 比值大于阈值则认为长度一致
+
+  // 2. 中心距合理性：两个灯条中心的距离（归一化到灯条平均长度，避免尺度影响）
+  float avg_light_length = (light_1.length + light_2.length) / 2;
+  float center_distance = cv::norm(light_1.center - light_2.center) / avg_light_length;  // 归一化中心距
+  // 中心距需在“小装甲板”或“大装甲板”的范围内
+  bool center_distance_ok = (a.min_small_center_distance <= center_distance && center_distance < a.max_small_center_distance) || 
+                            (a.min_large_center_distance <= center_distance && center_distance < a.max_large_center_distance);
+
+  // 3. 中心连线角度：两个灯条中心连线与水平方向的夹角
+  cv::Point2f diff = light_1.center - light_2.center;
+  float angle = std::abs(std::atan(diff.y / diff.x)) / CV_PI * 180;  // 弧度转角度
+  bool angle_ok = angle < a.max_angle;
+
+  // 4. 综合判断是否为有效装甲板
+  bool is_armor = light_ratio_ok && center_distance_ok && angle_ok;
+
+  // 5. 区分装甲板类型（大/小）
+  ArmorType type;
+  if (is_armor) {
+    type = center_distance > a.min_large_center_distance ? ArmorType::LARGE : ArmorType::SMALL;
+  } else {
+    type = ArmorType::INVALID;
+  }
+
+  // 填充调试信息（用于可视化调试）
+  auto_aim_interfaces::msg::DebugArmor armor_data;
+  armor_data.type = ARMOR_TYPE_STR[static_cast<int>(type)];  // 类型字符串
+  armor_data.center_x = (light_1.center.x + light_2.center.x) / 2;  // 装甲板中心x坐标
+  armor_data.light_ratio = light_length_ratio;
+  armor_data.center_distance = center_distance;
+  armor_data.angle = angle;
+  this->debug_armors.data.emplace_back(armor_data);
+
+  return type;
+}
+getAllNumbersImage函数：
+cv::Mat Detector::getAllNumbersImage()
+{
+  if (armors_.empty()) {
+    return cv::Mat(cv::Size(20, 28), CV_8UC1
+获取所有数字ROI图像
+我认为理想的自瞄流程（暂时不会写）：
+1、接收一帧图像
+
+2、检验当前两个状态（searching_state和tracking_state）
+
+3、先检查searching_state：是否找到灯条、是否匹配到装甲板候选区、分类器筛选候选区、发送目标装甲板信息、初始化追踪器
+
+4、进入tracking_state，判断是否在追踪区域找到灯条
+
+使用数字识别，相机亮度调整的比较高，光晕和反光较严重。体现在代码上的影响为对寻找灯条步骤中的二值化参数要求较高。所以使用多个二值化阈值同时处理，再将重复的灯条区域剔除，以获取相对更好的稳定性。
+
+能量机关由于需要预测，所以需要定位中心点的位置，中心点直接找不好找，首先寻找特征更强的扇叶，利用中心点和扇叶大致的相对位置，缩小寻找中心的区域，使得对中心的定位不容易出错
+

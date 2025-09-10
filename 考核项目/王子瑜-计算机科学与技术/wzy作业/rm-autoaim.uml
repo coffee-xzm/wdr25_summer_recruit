@@ -1,0 +1,2525 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XPD:PROJECT xmlns:XPD="http://www.staruml.com" version="1">
+<XPD:HEADER>
+<XPD:SUBUNITS>
+</XPD:SUBUNITS>
+<XPD:PROFILES>
+</XPD:PROFILES>
+</XPD:HEADER>
+<XPD:BODY>
+<XPD:OBJ name="DocumentElement" type="UMLProject" guid="FysVW3byP0KePj56o6ooPgAA">
+<XPD:ATTR name="Title" type="string">无标题
+
+</XPD:ATTR>
+<XPD:ATTR name="#OwnedElements" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLPackage" guid="1asIaRy10k+Uq/4sgEhRSgAA">
+<XPD:ATTR name="Name" type="string">Package1</XPD:ATTR>
+<XPD:REF name="Namespace">FysVW3byP0KePj56o6ooPgAA</XPD:REF>
+<XPD:ATTR name="#OwnedElements" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLPackage" guid="pSotP1fvG0y3BAnDjLB0QgAA">
+<XPD:ATTR name="Name" type="string">rm_auto_aim</XPD:ATTR>
+<XPD:REF name="Namespace">1asIaRy10k+Uq/4sgEhRSgAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLClassDiagram" guid="/O8C5kb4FEmK9ZCAts/knAAA">
+<XPD:ATTR name="Name" type="string">Overview of rm_auto_aim</XPD:ATTR>
+<XPD:REF name="DiagramOwner">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLClassDiagramView" guid="ABkBBPWJX0qOGOXoRZD46wAA">
+<XPD:REF name="Diagram">/O8C5kb4FEmK9ZCAts/knAAA</XPD:REF>
+<XPD:ATTR name="#OwnedViews" type="integer">9</XPD:ATTR>
+<XPD:OBJ name="OwnedViews[0]" type="UMLClassView" guid="pAYdD91reECpqC5Sjxn7zwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">10</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">138</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">163</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">134</XPD:ATTR>
+<XPD:REF name="Model">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="Ab5H46CtcE20v5dQhnD5mwAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="mtMH6nYN8EKD6kcIZPnnVgAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">ArmorType</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="FWN7fAzKYkSiPCQ8MziwuAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="7GpOx1BJuE23Xq8QBnKbWQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="OJM5AY+gd0GmxHnoN8BbEQAA">
+<XPD:REF name="Model">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="ds2LswZaoU2VjmTyJ4JqCQAA">
+<XPD:REF name="Model">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="EHGLRRi2nkiVOVYZjsAgBAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[1]" type="UMLClassView" guid="E6vQHlU0KkOY9qPfIl8KWgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">190</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">119</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">201</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">173</XPD:ATTR>
+<XPD:REF name="Model">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="0lb7ck6f1U2+5W2XU7IkpwAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="7Umb/hchWUya4rkkXaa8jAAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Armor</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="qeTT7Pkh9Ui/REmUcLcfvgAA">
+<XPD:ATTR name="Text" type="string">&lt;&lt;CppStruct&gt;&gt;</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="Fyt0kh7VhkKwQ+9mQb2WwQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="sYpsc2iCR0a2RAVdCE/+rAAA">
+<XPD:REF name="Model">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="v9uZ+w87R0yzQ4N2CEmCTgAA">
+<XPD:REF name="Model">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="7f7o96zcEEW/bPB0VbOvyQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[2]" type="UMLClassView" guid="8Ud4894dpUOlM+C4lNLVMgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">408</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">54</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">398</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">303</XPD:ATTR>
+<XPD:REF name="Model">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="RA4NAlSDEE2YiXsR3XQrtAAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="YKqMq3efUUGBiG6nZJJzQgAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Detector</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="beo0mYCX6kKweAJKkqOskgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="FlqpcSS6T0+73TdUldmvagAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="qOgLhUxIvEaYmv8Q32vs1wAA">
+<XPD:REF name="Model">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="HMq70g40g0aoXu3/WnGrugAA">
+<XPD:REF name="Model">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="8GJ+CuJHsEizv8FrCA9B8wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[3]" type="UMLClassView" guid="TFT6qVDj0UeYRtDSZgoD7QAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">824</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">8</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">461</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">394</XPD:ATTR>
+<XPD:REF name="Model">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="E7HbYHzWK0ud3nculZ+CMQAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="/U64GZBIjE6YbECblLZRKQAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">ArmorDetectorNode</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="RTxv7OblnEStdeIzpJpprwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="yEr5Zrr2cE6tZbiMaqf/IAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="aHH7c8jQKEqjedFj1bNYHgAA">
+<XPD:REF name="Model">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="VGDHJCc9e0moEqnt0Zfx2AAA">
+<XPD:REF name="Model">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="wdwfJMlpBUquIUqIjdUGqAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[4]" type="UMLClassView" guid="ArDIOi2PnkWETC1OYC2biQAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">1302</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">145</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">334</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">121</XPD:ATTR>
+<XPD:REF name="Model">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="BmzNtslSb0OjAs0kNlLAtQAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="F0dhB3pIfU2Ns+BK5LmR7gAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">NumberClassifier</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="AaKb7M03+UiKMhHhoGf5RQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="0rrYtov0oEixTQSvWOW/egAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="IegFs6Te70iolhAL/crOPgAA">
+<XPD:REF name="Model">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="gor7Wyyc9EeMV1T2Zjp2aQAA">
+<XPD:REF name="Model">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="NXvmqGN7vkGNXSr1ZSfJ/QAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[5]" type="UMLClassView" guid="V3EMFzcPH0yRmyTQhkPpTwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">1654</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">138</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">543</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">134</XPD:ATTR>
+<XPD:REF name="Model">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="RhKQvw9LbEm5ArXFDvF3SgAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="tisvUUyg80Opp/3uZd6mxAAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">PnPSolver</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="pFS8lNzX8kSBBgfNZ2aGowAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="Xkp2SvnZ0E+kXJjauiQ+/AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="1iJo7Nv9xkeMUqBXVIg0yAAA">
+<XPD:REF name="Model">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="TBaS/bDx5UCVWq0Ek+PRbAAA">
+<XPD:REF name="Model">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="5dCo0aX5K0uXQaxBLVdsqQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[6]" type="UMLClassView" guid="XEcz+tDa+UqHGIHJJH+Z9wAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">2214</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">47</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">789</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">316</XPD:ATTR>
+<XPD:REF name="Model">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="PjksGF1f6UqmSHT103fuNgAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="0ayeAqcvaECI8Gpuc5z94gAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">ExtendedKalmanFilter</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="SXigb90OTUubbQZ1PbhkQgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LJ2pzgkp70WhkvzO273hPAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="vhaVemm15kGAg3AV3E0k4QAA">
+<XPD:REF name="Model">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="iSQ+98feGEyTO7+4h9Lj8AAA">
+<XPD:REF name="Model">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="rTVn8ZpjhUWkTPhGDgYDCQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[7]" type="UMLClassView" guid="tEFBECNk4EGl2NriP9qC3AAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">3020</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">15</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">410</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">381</XPD:ATTR>
+<XPD:REF name="Model">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="5lVvbsos9ESx2wExBdmdVgAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="K/OTmVtXiUCTZlLXyGnquQAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Tracker</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="6ztGwQHoA0ScMZpa8q+36AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="jw+/fgsv5EStTZM8XfwSpQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="jslV2Zy3UEOMXcJu9JU0pAAA">
+<XPD:REF name="Model">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="TwspXuJtWkuzhDb3kNxLjgAA">
+<XPD:REF name="Model">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="ETcyPNBNu0Klex+XzZm/pAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[8]" type="UMLClassView" guid="ddnc44cuwkq/U0fZaG8wxAAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">3448</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">15</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">418</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">381</XPD:ATTR>
+<XPD:REF name="Model">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="nKOkkg+QYkyumdANlu7h8wAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="VX6otqYo60WJITw5TmHYqAAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">ArmorTrackerNode</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="+KVQMaJlQkmRI6vlhflD3QAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="DnlwEZZxeUasiH6NxYJpQQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="TuJmdlytzkahCc1C1mlRWwAA">
+<XPD:REF name="Model">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="+rfflzvcQEqaw26L5CMtGAAA">
+<XPD:REF name="Model">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="fDiZX5W1KkevJrY58eUV0AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#OwnedElements" type="integer">9</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLClass" guid="qKesZNYq8UqdCH2/7+2D1QAA">
+<XPD:ATTR name="Name" type="string">ArmorType</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">pAYdD91reECpqC5Sjxn7zwAA</XPD:REF>
+<XPD:REF name="Views[1]">OJM5AY+gd0GmxHnoN8BbEQAA</XPD:REF>
+<XPD:REF name="Views[2]">ds2LswZaoU2VjmTyJ4JqCQAA</XPD:REF>
+<XPD:REF name="Views[3]">EHGLRRi2nkiVOVYZjsAgBAAA</XPD:REF>
+<XPD:ATTR name="#OwnedElements" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLClass" guid="SJnXDaqYMkaUzjjSekfdOwAA">
+<XPD:ATTR name="Name" type="string">Light</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">CppStruct</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Namespace">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+<XPD:ATTR name="#Operations" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="xR/OaMhut0qiWWTh72WoYQAA">
+<XPD:ATTR name="Name" type="string">Light</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">create</XPD:ATTR>
+<XPD:REF name="Owner">SJnXDaqYMkaUzjjSekfdOwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="QczRu3Q34kuoY94WBgH3qAAA">
+<XPD:ATTR name="Name" type="string">box</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::RotatedRect</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">xR/OaMhut0qiWWTh72WoYQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">Kc7kB9IAtUy2Zk3MBIgCgAAA</XPD:REF>
+<XPD:ATTR name="#TypedParameters" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedParameters[0]">hV6g5QndBkmEnn+qfDhE3QAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">7</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="EXPzU8iGME2xLebX3S9UHgAA">
+<XPD:ATTR name="Name" type="string">ARMOR_TYPE_STR</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="Changeability" type="UMLChangeableKind">ckFrozen</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::string</XPD:ATTR>
+<XPD:REF name="Owner">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="YDy6Gp1jwkiji4KAc6JmWQAA">
+<XPD:ATTR name="Name" type="string">color</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="/4wao169N0O1EmcBPV6c4wAA">
+<XPD:ATTR name="Name" type="string">top</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Point2f</XPD:ATTR>
+<XPD:REF name="Owner">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="iJa1NZwUMkuc1GYd9ovkwQAA">
+<XPD:ATTR name="Name" type="string">bottom</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Point2f</XPD:ATTR>
+<XPD:REF name="Owner">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="4gAGkz2+GUad0c0lm/FHXAAA">
+<XPD:ATTR name="Name" type="string">length</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="2h+Y5jado0CSjeBPCO/9mgAA">
+<XPD:ATTR name="Name" type="string">width</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="K8UiQODdKU+RHVo7zufTTgAA">
+<XPD:ATTR name="Name" type="string">tilt_angle</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">float</XPD:ATTR>
+<XPD:REF name="Owner">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[1]" type="UMLClass" guid="CCY83Qql20OYqmANRuZuyAAA">
+<XPD:ATTR name="Name" type="string">Armor</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">CppStruct</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">E6vQHlU0KkOY9qPfIl8KWgAA</XPD:REF>
+<XPD:REF name="Views[1]">sYpsc2iCR0a2RAVdCE/+rAAA</XPD:REF>
+<XPD:REF name="Views[2]">v9uZ+w87R0yzQ4N2CEmCTgAA</XPD:REF>
+<XPD:REF name="Views[3]">7f7o96zcEEW/bPB0VbOvyQAA</XPD:REF>
+<XPD:ATTR name="#Operations" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="7oTj4DHEH0WEn3Cj5s8S0QAA">
+<XPD:ATTR name="Name" type="string">Armor</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">create</XPD:ATTR>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="F9og7hatQUmUPDEPXOOJVQAA">
+<XPD:ATTR name="Name" type="string">l1</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">7oTj4DHEH0WEn3Cj5s8S0QAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="plqGqKsTxUi+0r3tIkNynQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">F9og7hatQUmUPDEPXOOJVQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="zR1bP1DPU06KeNuBXno0ogAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">F9og7hatQUmUPDEPXOOJVQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="0lanZ3Tl+Eu4Umr8aJMOAAAA">
+<XPD:ATTR name="Name" type="string">l2</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">7oTj4DHEH0WEn3Cj5s8S0QAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="qVYjQAbLO0u+posa2bJMAgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">0lanZ3Tl+Eu4Umr8aJMOAAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="VzFDBkjAmkuOUZJ0qYFy3gAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">0lanZ3Tl+Eu4Umr8aJMOAAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">dUzXADrALkOqYW2uTMbCNQAA</XPD:REF>
+<XPD:ATTR name="#TypedParameters" type="integer">4</XPD:ATTR>
+<XPD:REF name="TypedParameters[0]">pxW2zaKq602QnsRHEuKPEQAA</XPD:REF>
+<XPD:REF name="TypedParameters[1]">zkCSB2H6ZEOuW9OsG7GSTAAA</XPD:REF>
+<XPD:REF name="TypedParameters[2]">jjQKxPKlVEOgOOxNvIbSjgAA</XPD:REF>
+<XPD:REF name="TypedParameters[3]">Y9vEhfmGGUuCTJhYVS0uUwAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">8</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="g14RyVSgAECav5kcEFwobwAA">
+<XPD:ATTR name="Name" type="string">left_light</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="NPpEsORS9kCiWycDrrXWJQAA">
+<XPD:ATTR name="Name" type="string">right_light</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="FF8yeItdVk2y/AvBDeSVYAAA">
+<XPD:ATTR name="Name" type="string">center</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Point2f</XPD:ATTR>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="Kc7kB9IAtUy2Zk3MBIgCgAAA">
+<XPD:ATTR name="Name" type="string">type</XPD:ATTR>
+<XPD:REF name="Type_">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="1byWvzch2E6kDyY0VhS/HAAA">
+<XPD:ATTR name="Name" type="string">number_img</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="NS/4Gt29SEi78ZBqPA76GAAA">
+<XPD:ATTR name="Name" type="string">number</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::string</XPD:ATTR>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="+acaJp9ZskuxzY1EpryRtQAA">
+<XPD:ATTR name="Name" type="string">confidence</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">float</XPD:ATTR>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[7]" type="UMLAttribute" guid="vUSAo8sPMUalt4m/NyhwwgAA">
+<XPD:ATTR name="Name" type="string">classfication_result</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::string</XPD:ATTR>
+<XPD:REF name="Owner">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[2]" type="UMLClass" guid="/LYSw20kFkyp2Zpmx3cFWwAA">
+<XPD:ATTR name="Name" type="string">Detector</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">8Ud4894dpUOlM+C4lNLVMgAA</XPD:REF>
+<XPD:REF name="Views[1]">qOgLhUxIvEaYmv8Q32vs1wAA</XPD:REF>
+<XPD:REF name="Views[2]">HMq70g40g0aoXu3/WnGrugAA</XPD:REF>
+<XPD:REF name="Views[3]">8GJ+CuJHsEizv8FrCA9B8wAA</XPD:REF>
+<XPD:ATTR name="#OwnedElements" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLClass" guid="a3pmxul6/E2bWecvGcrFgwAA">
+<XPD:ATTR name="Name" type="string">LightParams</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">CppStruct</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Namespace">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">kozD9DkUY0qCfNnoWzztDgAA</XPD:REF>
+<XPD:ATTR name="#TypedParameters" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedParameters[0]">jgL/KBqnvk2XxibEsNPa+wAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="8kZmTKCXt0W0Yz50HWP8MAAA">
+<XPD:ATTR name="Name" type="string">min_ratio</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">a3pmxul6/E2bWecvGcrFgwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="vVhPTldneUu9RrhxbwZYGAAA">
+<XPD:ATTR name="Name" type="string">max_ratio</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">a3pmxul6/E2bWecvGcrFgwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="uGKhKmjFK0iUl+y0BmJILwAA">
+<XPD:ATTR name="Name" type="string">max_angle</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">a3pmxul6/E2bWecvGcrFgwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[1]" type="UMLClass" guid="oFWBa64Cp0SB26v5mFebVgAA">
+<XPD:ATTR name="Name" type="string">ArmorParams</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">CppStruct</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Namespace">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">3I5aKnNUZEOq1l2J1wUG8gAA</XPD:REF>
+<XPD:ATTR name="#TypedParameters" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedParameters[0]">GWGZKh8zikugxvjP++3kKAAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">6</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="u23of/iqfkm2XlA1WCAz4AAA">
+<XPD:ATTR name="Name" type="string">min_light_ratio</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">oFWBa64Cp0SB26v5mFebVgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="V2gqznr/AEeQGNhaUK7tuAAA">
+<XPD:ATTR name="Name" type="string">min_small_center_distance</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">oFWBa64Cp0SB26v5mFebVgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="aL849K2X+0mZKtHxO8tuPAAA">
+<XPD:ATTR name="Name" type="string">max_small_center_distance</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">oFWBa64Cp0SB26v5mFebVgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="UbHQVPe2WUewNJ3o/qmOGAAA">
+<XPD:ATTR name="Name" type="string">min_large_center_distance</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">oFWBa64Cp0SB26v5mFebVgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="bES4XHYnTU2Tv8zqhfZy9wAA">
+<XPD:ATTR name="Name" type="string">max_large_center_distance</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">oFWBa64Cp0SB26v5mFebVgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="xvl82yUhXEiCWknvjyEWUAAA">
+<XPD:ATTR name="Name" type="string">max_angle</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">oFWBa64Cp0SB26v5mFebVgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Operations" type="integer">10</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="UstiqOZRd0GfmguI8i0KJAAA">
+<XPD:ATTR name="Name" type="string">Detector</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">create</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="1pSy/wur9kWafN3TfxDpOQAA">
+<XPD:ATTR name="Name" type="string">bin_thres</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">UstiqOZRd0GfmguI8i0KJAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="oKNu+fIrR0yZ+MqjVy0yfAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">1pSy/wur9kWafN3TfxDpOQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="aWH1uqVbwkOR2oABYZbQPgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">1pSy/wur9kWafN3TfxDpOQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="SjzdQRZUcU2IIlgTdrpPtQAA">
+<XPD:ATTR name="Name" type="string">color</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">UstiqOZRd0GfmguI8i0KJAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="zafBy0LZDUS4Q+4dhAiJ1AAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">SjzdQRZUcU2IIlgTdrpPtQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="gFiOJj6+yk6FT5T3lWutxwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">SjzdQRZUcU2IIlgTdrpPtQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[2]" type="UMLParameter" guid="jgL/KBqnvk2XxibEsNPa+wAA">
+<XPD:ATTR name="Name" type="string">l</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">UstiqOZRd0GfmguI8i0KJAAA</XPD:REF>
+<XPD:REF name="Type_">a3pmxul6/E2bWecvGcrFgwAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="ompLsTriO0WEbHDrZhJ5BgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">jgL/KBqnvk2XxibEsNPa+wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="nDYeOpy6e0GUgBRuf5ntogAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">jgL/KBqnvk2XxibEsNPa+wAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[3]" type="UMLParameter" guid="GWGZKh8zikugxvjP++3kKAAA">
+<XPD:ATTR name="Name" type="string">a</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">UstiqOZRd0GfmguI8i0KJAAA</XPD:REF>
+<XPD:REF name="Type_">oFWBa64Cp0SB26v5mFebVgAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="C273DaX6W0a/YAsY1zX+nAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">GWGZKh8zikugxvjP++3kKAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="vGiRHLGOW0qPx9VcNbx7CwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">GWGZKh8zikugxvjP++3kKAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[1]" type="UMLOperation" guid="bdKdHyYxdU2L5cdXNAOZawAA">
+<XPD:ATTR name="Name" type="string">detect</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="Ii8xUFZ1f0SaQRQmpL1sMQAA">
+<XPD:ATTR name="Name" type="string">input</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">bdKdHyYxdU2L5cdXNAOZawAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="e9/z2Opc1k++bh6JlN31LQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">Ii8xUFZ1f0SaQRQmpL1sMQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="ia+rzFCpNE6OuAFaAnf7twAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">Ii8xUFZ1f0SaQRQmpL1sMQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="ITTft9mHokOst5nW47AFYwAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Armor&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">bdKdHyYxdU2L5cdXNAOZawAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[2]" type="UMLOperation" guid="ZgCupZ73hUmVKlgyyW1OBQAA">
+<XPD:ATTR name="Name" type="string">preprocessImage</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="VmSpkv/2ekO8kgXr9X87ZwAA">
+<XPD:ATTR name="Name" type="string">input</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">ZgCupZ73hUmVKlgyyW1OBQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="bnNKmDL6IUyX6uE9s7+DWgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">VmSpkv/2ekO8kgXr9X87ZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="cTsD1pS0u0uedloclXYhBgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">VmSpkv/2ekO8kgXr9X87ZwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="xGsgb7b8MEyMl7YRKBHZbAAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">ZgCupZ73hUmVKlgyyW1OBQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[3]" type="UMLOperation" guid="xpME5R8qdkercLTSgfLP8AAA">
+<XPD:ATTR name="Name" type="string">findLights</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="7UWr9k8DlUyQ0jyvWnQo+AAA">
+<XPD:ATTR name="Name" type="string">rbg_img</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">xpME5R8qdkercLTSgfLP8AAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="NZJkjRHeH0i4d7Nai6x3UwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">7UWr9k8DlUyQ0jyvWnQo+AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="fOeyN7FhGkWtLBI36Lv/DQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">7UWr9k8DlUyQ0jyvWnQo+AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="ALVCb/FJWUeIxk4NWATP9gAA">
+<XPD:ATTR name="Name" type="string">binary_img</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">xpME5R8qdkercLTSgfLP8AAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="KV9wzcHUS0Sqs53od0Bm+wAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">ALVCb/FJWUeIxk4NWATP9gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="kh8UCVrNrEGGfXLAylfTlwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">ALVCb/FJWUeIxk4NWATP9gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[2]" type="UMLParameter" guid="URwjPJvuJ0CUHbdMCASpogAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Light&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">xpME5R8qdkercLTSgfLP8AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[4]" type="UMLOperation" guid="8BpVAztTm06MSKLua306MAAA">
+<XPD:ATTR name="Name" type="string">matchLights</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="PeSTp13sUUiWOIOLR7rJegAA">
+<XPD:ATTR name="Name" type="string">lights</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Light&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">8BpVAztTm06MSKLua306MAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="Ji+/3Qm2x0+55Kq7tSse4QAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">PeSTp13sUUiWOIOLR7rJegAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="522ipAyYr0OHWsQYqO7eRQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">PeSTp13sUUiWOIOLR7rJegAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="+VngwB2I8kifNX9npG7Q+gAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Armor&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">8BpVAztTm06MSKLua306MAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[5]" type="UMLOperation" guid="ldZ1s3GYrEaPERE+qx0KNwAA">
+<XPD:ATTR name="Name" type="string">getAllNumbersImage</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="0P2sqpgzTUaXJVzQioBTKAAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">ldZ1s3GYrEaPERE+qx0KNwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[6]" type="UMLOperation" guid="EaK6IcFHG0C5mLgowY9QUAAA">
+<XPD:ATTR name="Name" type="string">drawResults</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="GBtsCVI07U6bY9Td5eDLUQAA">
+<XPD:ATTR name="Name" type="string">img</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">EaK6IcFHG0C5mLgowY9QUAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="G2wPraJ2yE2I2DsAuEwrXwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">GBtsCVI07U6bY9Td5eDLUQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="ai2MH0DS/U6Pz67xeVk7pgAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">EaK6IcFHG0C5mLgowY9QUAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[7]" type="UMLOperation" guid="Fbnlpv9Yk0mVn7tbhkBENgAA">
+<XPD:ATTR name="Name" type="string">isLight</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="H/K4JKG4ak+0U+vH5bZPgQAA">
+<XPD:ATTR name="Name" type="string">possible_light</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">Fbnlpv9Yk0mVn7tbhkBENgAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="AeHnjVbg8Ea+tKWA+1IBZAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">H/K4JKG4ak+0U+vH5bZPgQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="J8nU5ANk0UCnM/Ay1kBxkQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">H/K4JKG4ak+0U+vH5bZPgQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="x0TpWxWUB0GcQ62gwthrUAAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">bool</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">Fbnlpv9Yk0mVn7tbhkBENgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[8]" type="UMLOperation" guid="OpcvgfR2NEajv1AInLr6MAAA">
+<XPD:ATTR name="Name" type="string">containLight</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="lLI1TR2bJka54CYpP1wsNgAA">
+<XPD:ATTR name="Name" type="string">light_1</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">OpcvgfR2NEajv1AInLr6MAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="qwAHnnRoj0mc+7M4trU/AgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">lLI1TR2bJka54CYpP1wsNgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="cGJVRQlUWUOPIqpX8YhOsQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">lLI1TR2bJka54CYpP1wsNgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="dL6P0Qbij02CE830e/8z2AAA">
+<XPD:ATTR name="Name" type="string">light_2</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">OpcvgfR2NEajv1AInLr6MAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="sUUlZeYmkUGxtcu7yirL9wAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">dL6P0Qbij02CE830e/8z2AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="nrktf/Hgp0GNeXfLprSckwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">dL6P0Qbij02CE830e/8z2AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[2]" type="UMLParameter" guid="0s6H7aEl3EKzlVWBmfeIxQAA">
+<XPD:ATTR name="Name" type="string">lights</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Light&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">OpcvgfR2NEajv1AInLr6MAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="RFrhYw2PfUyq6J9YQJIRAwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">0s6H7aEl3EKzlVWBmfeIxQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="iY+I2aQLsUCEwzIbEeknFgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">0s6H7aEl3EKzlVWBmfeIxQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[3]" type="UMLParameter" guid="dgNU5IV7LEa5Zt8hFVBFjAAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">bool</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">OpcvgfR2NEajv1AInLr6MAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[9]" type="UMLOperation" guid="p92dZV5GuEq7nAeq/GI0tgAA">
+<XPD:ATTR name="Name" type="string">isArmor</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="1DG1CEl2NkOmA5/kNFMteAAA">
+<XPD:ATTR name="Name" type="string">light_1</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">p92dZV5GuEq7nAeq/GI0tgAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="+9p6Km0YVECKoZsUIUi2OQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">1DG1CEl2NkOmA5/kNFMteAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="HHlRBnskJkSb+BQG7McfGAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">1DG1CEl2NkOmA5/kNFMteAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="Yp639xsCrEij5EujIojsDwAA">
+<XPD:ATTR name="Name" type="string">light_2</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Light</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">p92dZV5GuEq7nAeq/GI0tgAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="yL4ZlGwgxEmZ3Gqkv5fB2QAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">Yp639xsCrEij5EujIojsDwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="3xTWulVAXkKI4Lm9Sjj1vQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">Yp639xsCrEij5EujIojsDwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[2]" type="UMLParameter" guid="hV6g5QndBkmEnn+qfDhE3QAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">p92dZV5GuEq7nAeq/GI0tgAA</XPD:REF>
+<XPD:REF name="Type_">qKesZNYq8UqdCH2/7+2D1QAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Attributes" type="integer">10</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="D4lxP7y2f0KyFJnnMfr88wAA">
+<XPD:ATTR name="Name" type="string">binary_thres</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="yPx+71RyOEiE5eOon/ibYgAA">
+<XPD:ATTR name="Name" type="string">detect_color</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="kozD9DkUY0qCfNnoWzztDgAA">
+<XPD:ATTR name="Name" type="string">l</XPD:ATTR>
+<XPD:REF name="Type_">a3pmxul6/E2bWecvGcrFgwAA</XPD:REF>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="3I5aKnNUZEOq1l2J1wUG8gAA">
+<XPD:ATTR name="Name" type="string">a</XPD:ATTR>
+<XPD:REF name="Type_">oFWBa64Cp0SB26v5mFebVgAA</XPD:REF>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="f1ix4BVgfUeuztsneyZcFAAA">
+<XPD:ATTR name="Name" type="string">classifier</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::unique_ptr&lt;NumberClassifier&gt;</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="PUlBv8PgPUCtg0iiSzoymwAA">
+<XPD:ATTR name="Name" type="string">binary_img</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="6iCuZBzxCUyiZsFGg+1OfAAA">
+<XPD:ATTR name="Name" type="string">debug_lights</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">auto_aim_interfaces::msg::DebugLights</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[7]" type="UMLAttribute" guid="aOrVIZEpqk+ngntBSI1EvgAA">
+<XPD:ATTR name="Name" type="string">debug_armors</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">auto_aim_interfaces::msg::DebugArmors</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[8]" type="UMLAttribute" guid="dlQDhKpYcU6vb/9OUcV4zwAA">
+<XPD:ATTR name="Name" type="string">lights_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Light&gt;</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[9]" type="UMLAttribute" guid="+YO6ej3xVEmVfDrrbp5QQQAA">
+<XPD:ATTR name="Name" type="string">armors_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Armor&gt;</XPD:ATTR>
+<XPD:REF name="Owner">/LYSw20kFkyp2Zpmx3cFWwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[3]" type="UMLClass" guid="AYgGhHNvW0+keI7ftFembQAA">
+<XPD:ATTR name="Name" type="string">ArmorDetectorNode</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">TFT6qVDj0UeYRtDSZgoD7QAA</XPD:REF>
+<XPD:REF name="Views[1]">aHH7c8jQKEqjedFj1bNYHgAA</XPD:REF>
+<XPD:REF name="Views[2]">VGDHJCc9e0moEqnt0Zfx2AAA</XPD:REF>
+<XPD:REF name="Views[3]">wdwfJMlpBUquIUqIjdUGqAAA</XPD:REF>
+<XPD:ATTR name="#Operations" type="integer">7</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="H1Jms/ntxUygEI9NrDL0kAAA">
+<XPD:ATTR name="Name" type="string">ArmorDetectorNode</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">create</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="VLO3NWhbQUanPaYwgVRk2QAA">
+<XPD:ATTR name="Name" type="string">options</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::NodeOptions</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">H1Jms/ntxUygEI9NrDL0kAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="rdWqN5SW7kefTJsasu87RQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">VLO3NWhbQUanPaYwgVRk2QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="NLM2JyFg6UGffFqFLvDwgQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">VLO3NWhbQUanPaYwgVRk2QAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[1]" type="UMLOperation" guid="yc8zLtSpCEiHhwADCi0IcAAA">
+<XPD:ATTR name="Name" type="string">imageCallback</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="s/3EklJYj0e23oLFVa7EFQAA">
+<XPD:ATTR name="Name" type="string">img_msg</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">sensor_msgs::msg::Image::ConstSharedPtr</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yc8zLtSpCEiHhwADCi0IcAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="aiRE5RxN20qCWj4+PZqh+AAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">s/3EklJYj0e23oLFVa7EFQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="jMmxUNsUZkq7q/3gLkcoTgAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yc8zLtSpCEiHhwADCi0IcAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[2]" type="UMLOperation" guid="CsFkkUHg00WMsxI4B7J1xAAA">
+<XPD:ATTR name="Name" type="string">initDetector</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="ZQYJ/trrukmz6+6Bk+TTDgAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::unique_ptr&lt;Detector&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">CsFkkUHg00WMsxI4B7J1xAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[3]" type="UMLOperation" guid="7ZoqQ87JfEaRqsMLceogbwAA">
+<XPD:ATTR name="Name" type="string">detectArmors</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="QdJOJPrqaUCZKYdJXjYIMgAA">
+<XPD:ATTR name="Name" type="string">img_msg</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">sensor_msgs::msg::Image::ConstSharedPtr</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">7ZoqQ87JfEaRqsMLceogbwAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="/h/gOvpVcEK34ecPKpQjewAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">QdJOJPrqaUCZKYdJXjYIMgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="gfLmq/PeCE2/p5sd4YbTcwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">QdJOJPrqaUCZKYdJXjYIMgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="kv1HQFQslku1BTix+TPYlgAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Armor&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">7ZoqQ87JfEaRqsMLceogbwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[4]" type="UMLOperation" guid="5htW7YB9d0KBgdV0EG/p7AAA">
+<XPD:ATTR name="Name" type="string">createDebugPublishers</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="0VPFk+QyhUa6p76+XQLVeQAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">5htW7YB9d0KBgdV0EG/p7AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[5]" type="UMLOperation" guid="QCWWqYodV0y/6s0PZH6vPQAA">
+<XPD:ATTR name="Name" type="string">destroyDebugPublishers</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="IFXBMFOeAE+jfEWROjaGGgAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">QCWWqYodV0y/6s0PZH6vPQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[6]" type="UMLOperation" guid="y4nlPjoOG0iQ1HqJ+pZBJwAA">
+<XPD:ATTR name="Name" type="string">publishMarkers</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="hBhRh9zTSkS869SOHFo38AAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">y4nlPjoOG0iQ1HqJ+pZBJwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Attributes" type="integer">20</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="XHMXoOMIBk63lnjtrKJZegAA">
+<XPD:ATTR name="Name" type="string">detector_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::unique_ptr&lt;Detector&gt;</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="zX5wGUG+xUyTdeET0beq5AAA">
+<XPD:ATTR name="Name" type="string">armors_msg_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">auto_aim_interfaces::msg::Armors</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="ZMK4/yVDJEOGJWTBzWTX5AAA">
+<XPD:ATTR name="Name" type="string">armors_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Publisher&lt;auto_aim_interfaces::msg::Armors&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="lhvJKZFnskqMDgGVbkRqugAA">
+<XPD:ATTR name="Name" type="string">armor_marker_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">visualization_msgs::msg::Marker</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="6sCY/K16I0y8OVkBgOuNVQAA">
+<XPD:ATTR name="Name" type="string">text_marker_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">visualization_msgs::msg::Marker</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="PNpNSWzY2EuaPtBbAisrMQAA">
+<XPD:ATTR name="Name" type="string">marker_array_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">visualization_msgs::msg::MarkerArray</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="LaCHygUCQUaW5VH/1heQsAAA">
+<XPD:ATTR name="Name" type="string">marker_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Publisher&lt;visualization_msgs::msg::MarkerArray&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[7]" type="UMLAttribute" guid="abzKCd7U5UmMmCFfwy15DwAA">
+<XPD:ATTR name="Name" type="string">cam_info_sub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Subscription&lt;sensor_msgs::msg::CameraInfo&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[8]" type="UMLAttribute" guid="ODj2Ic8LcU+22n+BTgeiRgAA">
+<XPD:ATTR name="Name" type="string">cam_center_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Point2f</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[9]" type="UMLAttribute" guid="AJDUgwTCek+YM5yAATNfawAA">
+<XPD:ATTR name="Name" type="string">cam_info_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::shared_ptr&lt;sensor_msgs::msg::CameraInfo&gt;</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[10]" type="UMLAttribute" guid="UgU9HRUVP0ezZ2ottV/T9QAA">
+<XPD:ATTR name="Name" type="string">pnp_solver_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::unique_ptr&lt;PnPSolver&gt;</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[11]" type="UMLAttribute" guid="EPBTHQnmNEamXwNjPv/oXQAA">
+<XPD:ATTR name="Name" type="string">img_sub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Subscription&lt;sensor_msgs::msg::Image&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[12]" type="UMLAttribute" guid="Jjz26lZ5zEeg0xWNW1SgTAAA">
+<XPD:ATTR name="Name" type="string">debug_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">bool</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[13]" type="UMLAttribute" guid="8rW7+zPGZkOfOfUIzkVu4AAA">
+<XPD:ATTR name="Name" type="string">debug_param_sub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::shared_ptr&lt;rclcpp::ParameterEventHandler&gt;</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[14]" type="UMLAttribute" guid="fIkhR9vj2kWHwmWZ2yHzqwAA">
+<XPD:ATTR name="Name" type="string">debug_cb_handle_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::shared_ptr&lt;rclcpp::ParameterCallbackHandle&gt;</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[15]" type="UMLAttribute" guid="V2OTUvXuJE6Bu286d9tWzgAA">
+<XPD:ATTR name="Name" type="string">lights_data_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Publisher&lt;auto_aim_interfaces::msg::DebugLights&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[16]" type="UMLAttribute" guid="5l0qt/4N/kGTRwMWEjCfqwAA">
+<XPD:ATTR name="Name" type="string">armors_data_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Publisher&lt;auto_aim_interfaces::msg::DebugArmors&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[17]" type="UMLAttribute" guid="BcllHrPDmEWCrhFXgZzXvQAA">
+<XPD:ATTR name="Name" type="string">binary_img_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">image_transport::Publisher</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[18]" type="UMLAttribute" guid="8ZTKOmrJgUGvbz5+fgUQxwAA">
+<XPD:ATTR name="Name" type="string">number_img_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">image_transport::Publisher</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[19]" type="UMLAttribute" guid="ysWTvtwgh063+1HA7M8pXQAA">
+<XPD:ATTR name="Name" type="string">result_img_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">image_transport::Publisher</XPD:ATTR>
+<XPD:REF name="Owner">AYgGhHNvW0+keI7ftFembQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[4]" type="UMLClass" guid="Kb8bbRyzLEKxaD/fVrn7IQAA">
+<XPD:ATTR name="Name" type="string">NumberClassifier</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">ArDIOi2PnkWETC1OYC2biQAA</XPD:REF>
+<XPD:REF name="Views[1]">IegFs6Te70iolhAL/crOPgAA</XPD:REF>
+<XPD:REF name="Views[2]">gor7Wyyc9EeMV1T2Zjp2aQAA</XPD:REF>
+<XPD:REF name="Views[3]">NXvmqGN7vkGNXSr1ZSfJ/QAA</XPD:REF>
+<XPD:ATTR name="#Operations" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="3b6MbKRhs0Cp+NkJLDbTTAAA">
+<XPD:ATTR name="Name" type="string">extractNumbers</XPD:ATTR>
+<XPD:REF name="Owner">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="mxPapADYm0CynTx7WGMdZwAA">
+<XPD:ATTR name="Name" type="string">src</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">3b6MbKRhs0Cp+NkJLDbTTAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="eHc66OWJZkK2HPBuBDl56gAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">mxPapADYm0CynTx7WGMdZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="qIBeDfABkUSnhjlV3hhc+wAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">mxPapADYm0CynTx7WGMdZwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="q0PRcicIVU+ObDRMQotDDAAA">
+<XPD:ATTR name="Name" type="string">armors</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Armor&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">3b6MbKRhs0Cp+NkJLDbTTAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="quSZwzkyCUq10JEakJhiSAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">q0PRcicIVU+ObDRMQotDDAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[2]" type="UMLParameter" guid="XuQDhhsRzEuuoj01bCiZOAAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">3b6MbKRhs0Cp+NkJLDbTTAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[1]" type="UMLOperation" guid="KWFeMaT4Xkuu9XuR3AfzGgAA">
+<XPD:ATTR name="Name" type="string">classify</XPD:ATTR>
+<XPD:REF name="Owner">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="sV5kqr5Xgk2J3VUfjc7cqwAA">
+<XPD:ATTR name="Name" type="string">armors</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;Armor&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">KWFeMaT4Xkuu9XuR3AfzGgAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="zdPyzEdWC0ywPgL7YIB5wgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">sV5kqr5Xgk2J3VUfjc7cqwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="oCfILEpwSE+GQcUFmONZGwAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">KWFeMaT4Xkuu9XuR3AfzGgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Attributes" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="JH7KRQc/y0O6OdPzrJ8bxQAA">
+<XPD:ATTR name="Name" type="string">threshold</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="eZKMTQ7KO0qOh14s8+Mf1wAA">
+<XPD:ATTR name="Name" type="string">net_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::dnn::Net</XPD:ATTR>
+<XPD:REF name="Owner">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="TDZwJnfZR0ijBpIn1Fcw4AAA">
+<XPD:ATTR name="Name" type="string">class_names_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;std::string&gt;</XPD:ATTR>
+<XPD:REF name="Owner">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="5Wc2fSY20U+yfxhqWgY7SQAA">
+<XPD:ATTR name="Name" type="string">ignore_classes_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;std::string&gt;</XPD:ATTR>
+<XPD:REF name="Owner">Kb8bbRyzLEKxaD/fVrn7IQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[5]" type="UMLClass" guid="kjzboOwjA02P+MCi1HgL9wAA">
+<XPD:ATTR name="Name" type="string">PnPSolver</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">V3EMFzcPH0yRmyTQhkPpTwAA</XPD:REF>
+<XPD:REF name="Views[1]">1iJo7Nv9xkeMUqBXVIg0yAAA</XPD:REF>
+<XPD:REF name="Views[2]">TBaS/bDx5UCVWq0Ek+PRbAAA</XPD:REF>
+<XPD:REF name="Views[3]">5dCo0aX5K0uXQaxBLVdsqQAA</XPD:REF>
+<XPD:ATTR name="#Operations" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="cIc4HrClBUiy+tJGO49H4AAA">
+<XPD:ATTR name="Name" type="string">PnPSolver</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">create</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="m5zFgnpfekCBsWdeVaksUgAA">
+<XPD:ATTR name="Name" type="string">camera_matrix</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::array&lt;double, 9&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">cIc4HrClBUiy+tJGO49H4AAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="aeaZ+QtU7EawoD0bRzgyrwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">m5zFgnpfekCBsWdeVaksUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="vGSuU9qXW0O8RTvCDh8NfQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">m5zFgnpfekCBsWdeVaksUgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="rOTLB4Ak2kuQchhahjPUXwAA">
+<XPD:ATTR name="Name" type="string">distortion_coefficients</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;double&gt;</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">cIc4HrClBUiy+tJGO49H4AAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="l9BHkpCbq0+u6inH0jDX0wAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">rOTLB4Ak2kuQchhahjPUXwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="tJfJrgkRS0SUAG+Lr18xXwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">rOTLB4Ak2kuQchhahjPUXwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[1]" type="UMLOperation" guid="B1wlfH5tkkKvOXvQL/x/wwAA">
+<XPD:ATTR name="Name" type="string">solvePnP</XPD:ATTR>
+<XPD:REF name="Owner">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="pxW2zaKq602QnsRHEuKPEQAA">
+<XPD:ATTR name="Name" type="string">armor</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">B1wlfH5tkkKvOXvQL/x/wwAA</XPD:REF>
+<XPD:REF name="Type_">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="CssOUGVUpkOwYW8pmMNjNAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">pxW2zaKq602QnsRHEuKPEQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="sO0qLDPOCEqRaattg5N8sAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">pxW2zaKq602QnsRHEuKPEQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="GQKYHX0g5kCsfAiXEhKuVAAA">
+<XPD:ATTR name="Name" type="string">rvec</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">B1wlfH5tkkKvOXvQL/x/wwAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="ZzyVveyUO0SgIqVkE0BcwAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">GQKYHX0g5kCsfAiXEhKuVAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[2]" type="UMLParameter" guid="x9UzzUz++k2qZAMzLv2+vAAA">
+<XPD:ATTR name="Name" type="string">tvec</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">B1wlfH5tkkKvOXvQL/x/wwAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="WOQRmO52n0iPAPY+CRgCGAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">x9UzzUz++k2qZAMzLv2+vAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[3]" type="UMLParameter" guid="OrANhZmf30W7c3cFJvUAAQAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">bool</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">B1wlfH5tkkKvOXvQL/x/wwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[2]" type="UMLOperation" guid="lOJ++k/OgkiPXC7npxvrXQAA">
+<XPD:ATTR name="Name" type="string">calculateDistanceToCenter</XPD:ATTR>
+<XPD:REF name="Owner">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="hB630QMuTUi7PRELtlYVMgAA">
+<XPD:ATTR name="Name" type="string">image_point</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Point2f</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">lOJ++k/OgkiPXC7npxvrXQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="z38UAKkgI0ex7sNTQr9FIQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">hB630QMuTUi7PRELtlYVMgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="5AW8vgajz0KAayKs53E5hAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">hB630QMuTUi7PRELtlYVMgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="NNHE49C2MUeUQtxwzXj0VQAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">float</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">lOJ++k/OgkiPXC7npxvrXQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Attributes" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="PERHv+ob9EmFfcxBQ7PrzAAA">
+<XPD:ATTR name="Name" type="string">camera_matrix_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="Owner">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="M0SYIecx20uqv05BGsysEAAA">
+<XPD:ATTR name="Name" type="string">dist_coeffs_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">cv::Mat</XPD:ATTR>
+<XPD:REF name="Owner">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="Mq7ojW1kS0KFNfmDauTEdwAA">
+<XPD:ATTR name="Name" type="string">small_armor_points_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;cv::Point3f&gt;</XPD:ATTR>
+<XPD:REF name="Owner">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="YJMZo/H6LUCWdNQY+qb8MQAA">
+<XPD:ATTR name="Name" type="string">large_armor_points_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::vector&lt;cv::Point3f&gt;</XPD:ATTR>
+<XPD:REF name="Owner">kjzboOwjA02P+MCi1HgL9wAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[6]" type="UMLClass" guid="9IgN3y1cFEmoIlXiRokkUgAA">
+<XPD:ATTR name="Name" type="string">ExtendedKalmanFilter</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">XEcz+tDa+UqHGIHJJH+Z9wAA</XPD:REF>
+<XPD:REF name="Views[1]">vhaVemm15kGAg3AV3E0k4QAA</XPD:REF>
+<XPD:REF name="Views[2]">iSQ+98feGEyTO7+4h9Lj8AAA</XPD:REF>
+<XPD:REF name="Views[3]">rTVn8ZpjhUWkTPhGDgYDCQAA</XPD:REF>
+<XPD:ATTR name="#Operations" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="yxTvuW/cD0SFXXwly2s0uQAA">
+<XPD:ATTR name="Name" type="string">ExtendedKalmanFilter</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">create</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">7</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="4U6xQ9GMOEyqbt5QYgmgCwAA">
+<XPD:ATTR name="Name" type="string">f</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecVecFunc</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yxTvuW/cD0SFXXwly2s0uQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="28NTnbr150W5eVwtqxU3ZQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">4U6xQ9GMOEyqbt5QYgmgCwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="iORvt6nNEUyOhHykf6dU0AAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">4U6xQ9GMOEyqbt5QYgmgCwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="zCGHy998rE213KhSlZidIgAA">
+<XPD:ATTR name="Name" type="string">h</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecVecFunc</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yxTvuW/cD0SFXXwly2s0uQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="c1pmUmqs30STdlVj/vLSGgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">zCGHy998rE213KhSlZidIgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="DRlAgHs9+EKABNm9adhzDwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">zCGHy998rE213KhSlZidIgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[2]" type="UMLParameter" guid="0aSTyEbgFEKaEmlhjnNj6AAA">
+<XPD:ATTR name="Name" type="string">j_f</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecMatFunc</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yxTvuW/cD0SFXXwly2s0uQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="z9KwXHUUM0mz+RfOPJHO2QAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">0aSTyEbgFEKaEmlhjnNj6AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="QxS6Fcf/UEWH5FLomNIyKQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">0aSTyEbgFEKaEmlhjnNj6AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[3]" type="UMLParameter" guid="zkdESvhVWUSrxap4fJikTQAA">
+<XPD:ATTR name="Name" type="string">j_h</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecMatFunc</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yxTvuW/cD0SFXXwly2s0uQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="OGbYv7IzwUm9KHnXWgUoCQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">zkdESvhVWUSrxap4fJikTQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="3HWbM3QbYEOPwkj05lGeqwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">zkdESvhVWUSrxap4fJikTQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[4]" type="UMLParameter" guid="fHgVYmldQUm+DILr40a96AAA">
+<XPD:ATTR name="Name" type="string">u_q</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VoidMatFunc</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yxTvuW/cD0SFXXwly2s0uQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="MFRQZwr8C0qDS4i12oFj5gAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">fHgVYmldQUm+DILr40a96AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="RMBq6Oowy0yHZBF89gp1xgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">fHgVYmldQUm+DILr40a96AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[5]" type="UMLParameter" guid="ckF3+Gx270K4Ine76wa3JAAA">
+<XPD:ATTR name="Name" type="string">u_r</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecMatFunc</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yxTvuW/cD0SFXXwly2s0uQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="JiHq+FQcekuZHTTS6/ejHwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">ckF3+Gx270K4Ine76wa3JAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="ezc+kO98o067FA5EDXqJlwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">ckF3+Gx270K4Ine76wa3JAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[6]" type="UMLParameter" guid="UvQVoSDPEESI6/HWnVpERQAA">
+<XPD:ATTR name="Name" type="string">P0</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">yxTvuW/cD0SFXXwly2s0uQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="CnzU7sRUD0mzfCGjgIY1qwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">UvQVoSDPEESI6/HWnVpERQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="8yhrT+RQCkGNaXrRV3Ut7gAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">UvQVoSDPEESI6/HWnVpERQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[1]" type="UMLOperation" guid="vTjEFDJllkiB3tUp6AcGgQAA">
+<XPD:ATTR name="Name" type="string">setState</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="R8TU60GsBUOEiTau0Tr8qwAA">
+<XPD:ATTR name="Name" type="string">x0</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::VectorXd</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">vTjEFDJllkiB3tUp6AcGgQAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="CpBpn+KoFUOMLLI8fctn/AAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">R8TU60GsBUOEiTau0Tr8qwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="4GWl6uECoUCt9x7SapeT0gAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">R8TU60GsBUOEiTau0Tr8qwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="vnQvMe6Pkkuj35QFdCdkfAAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">vTjEFDJllkiB3tUp6AcGgQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[2]" type="UMLOperation" guid="KP2Ss6czIk6ZrAAH0qnlcQAA">
+<XPD:ATTR name="Name" type="string">predict</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="Zgi9BCI3wUaw4N3Tm8m/bQAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">KP2Ss6czIk6ZrAAH0qnlcQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[3]" type="UMLOperation" guid="pbdjIFZ8zUGLD0E0/vSj0wAA">
+<XPD:ATTR name="Name" type="string">update</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="oDCzqwidf0qcXb89Bv7DjwAA">
+<XPD:ATTR name="Name" type="string">z</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::VectorXd</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">pbdjIFZ8zUGLD0E0/vSj0wAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="k/qoxKrCUU+ZpfNLoVagQwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">oDCzqwidf0qcXb89Bv7DjwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="aRBDHrnijk2G6DmaLkq1bgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">oDCzqwidf0qcXb89Bv7DjwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="XGqLI9DWWkmXCbYwMokrNgAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">pbdjIFZ8zUGLD0E0/vSj0wAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">JaqUFTXmF0KcQ0BvRd2AeAAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">17</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="oJRNVbFk1Eq2KPcLs1Cy/QAA">
+<XPD:ATTR name="Name" type="string">f</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecVecFunc</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="3aQNYh0ClEibtJ3NVYECCQAA">
+<XPD:ATTR name="Name" type="string">h</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecVecFunc</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="U2GMh4u+pEGxeQcI7xQFoQAA">
+<XPD:ATTR name="Name" type="string">jacobian_f</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecMatFunc</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="AuLUDHFwsUePKzw69cvyUgAA">
+<XPD:ATTR name="Name" type="string">F</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="zZbqepAOzUiRAdLlfKEV6QAA">
+<XPD:ATTR name="Name" type="string">jacobian_h</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecMatFunc</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="R3t2JkuRs0iSNmQOkubpVwAA">
+<XPD:ATTR name="Name" type="string">H</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="r5OW7R8nf0G7S9aQHgyDVwAA">
+<XPD:ATTR name="Name" type="string">update_Q</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VoidMatFunc</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[7]" type="UMLAttribute" guid="kypGQh+qcEuLGOZko2ur9wAA">
+<XPD:ATTR name="Name" type="string">Q</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[8]" type="UMLAttribute" guid="SU9sQaK/jkijjmq+UTopbAAA">
+<XPD:ATTR name="Name" type="string">update_R</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">VecMatFunc</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[9]" type="UMLAttribute" guid="KQsMNDioyEemPeuz64E2pQAA">
+<XPD:ATTR name="Name" type="string">R</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[10]" type="UMLAttribute" guid="xonaIwfQPkmjdghJR+WZQgAA">
+<XPD:ATTR name="Name" type="string">P_pri</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[11]" type="UMLAttribute" guid="voR7ibpyiUyIOxDewZfK2QAA">
+<XPD:ATTR name="Name" type="string">P_post</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[12]" type="UMLAttribute" guid="envs6oJ3Gketc9X6L5DUIgAA">
+<XPD:ATTR name="Name" type="string">K</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[13]" type="UMLAttribute" guid="ur3xswSt80K70OGKFxqnXAAA">
+<XPD:ATTR name="Name" type="string">n</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[14]" type="UMLAttribute" guid="DWE7lNgZpkqPkotQIei4ewAA">
+<XPD:ATTR name="Name" type="string">I</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::MatrixXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[15]" type="UMLAttribute" guid="8Wwoxv46B0630LIr1AtsGAAA">
+<XPD:ATTR name="Name" type="string">x_pri</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::VectorXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[16]" type="UMLAttribute" guid="x1DaeXV160mtbXROCte32wAA">
+<XPD:ATTR name="Name" type="string">x_post</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::VectorXd</XPD:ATTR>
+<XPD:REF name="Owner">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[7]" type="UMLClass" guid="1jpHbqt+6EezC5qJItkdRAAA">
+<XPD:ATTR name="Name" type="string">Tracker</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">tEFBECNk4EGl2NriP9qC3AAA</XPD:REF>
+<XPD:REF name="Views[1]">jslV2Zy3UEOMXcJu9JU0pAAA</XPD:REF>
+<XPD:REF name="Views[2]">TwspXuJtWkuzhDb3kNxLjgAA</XPD:REF>
+<XPD:REF name="Views[3]">ETcyPNBNu0Klex+XzZm/pAAA</XPD:REF>
+<XPD:ATTR name="#OwnedElements" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLEnumeration" guid="2wEmGPkDuEeXOYoQlRuMaQAA">
+<XPD:ATTR name="Name" type="string">State</XPD:ATTR>
+<XPD:REF name="Namespace">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">mTE5/i9sGUazASJfnfchiAAA</XPD:REF>
+<XPD:ATTR name="#Literals" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Literals[0]" type="UMLEnumerationLiteral" guid="lyegoklxFkmk2NcQVd9tdAAA">
+<XPD:ATTR name="Name" type="string">LOST</XPD:ATTR>
+<XPD:REF name="Enumeration">2wEmGPkDuEeXOYoQlRuMaQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Literals[1]" type="UMLEnumerationLiteral" guid="kKt+ohhWKUm56svYwISF5gAA">
+<XPD:ATTR name="Name" type="string">DETECTING</XPD:ATTR>
+<XPD:REF name="Enumeration">2wEmGPkDuEeXOYoQlRuMaQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Literals[2]" type="UMLEnumerationLiteral" guid="9sqxVbLkP0SyauJVK2dwzwAA">
+<XPD:ATTR name="Name" type="string">TRACKING</XPD:ATTR>
+<XPD:REF name="Enumeration">2wEmGPkDuEeXOYoQlRuMaQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Literals[3]" type="UMLEnumerationLiteral" guid="00PfDsSgTEGDn6ObwvKLPwAA">
+<XPD:ATTR name="Name" type="string">TEMP_LOST</XPD:ATTR>
+<XPD:REF name="Enumeration">2wEmGPkDuEeXOYoQlRuMaQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Operations" type="integer">8</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="4QnmewTiI0+RzVJPj98+XQAA">
+<XPD:ATTR name="Name" type="string">Tracker</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">create</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="eH1GC2e4MkK/P7UGNpplMAAA">
+<XPD:ATTR name="Name" type="string">max_match_distance</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">4QnmewTiI0+RzVJPj98+XQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="dnbB06i4hky3zzmBYVPYhgAA">
+<XPD:ATTR name="Name" type="string">max_match_yaw_diff</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">4QnmewTiI0+RzVJPj98+XQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[1]" type="UMLOperation" guid="fsQ1lEgAd0ORtREeQ6WF5QAA">
+<XPD:ATTR name="Name" type="string">init</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="QP+vVFgyDE+RJW+X9pgYDgAA">
+<XPD:ATTR name="Name" type="string">armors_msg</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Armors::SharedPtr</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">fsQ1lEgAd0ORtREeQ6WF5QAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="QBnp/TCoIkmFR5RzFpct5AAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">QP+vVFgyDE+RJW+X9pgYDgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="i5GfIBfFHUaTR/m1x8kIKAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">QP+vVFgyDE+RJW+X9pgYDgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="/oCC8FAB6kiS0AkDAXcgjQAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">fsQ1lEgAd0ORtREeQ6WF5QAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[2]" type="UMLOperation" guid="bfWIuWLE40K+T+pk0RXEqwAA">
+<XPD:ATTR name="Name" type="string">update</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="sY5ysTyxI0m7F61S8BxjrAAA">
+<XPD:ATTR name="Name" type="string">armors_msg</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Armors::SharedPtr</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">bfWIuWLE40K+T+pk0RXEqwAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="qwnECtIH00GOYjVNH8z7cAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">sY5ysTyxI0m7F61S8BxjrAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="fyr0MX9nwE+QPoOP4FxtQQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">sY5ysTyxI0m7F61S8BxjrAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="hOm1ukLV2kmx8ziyDf/cAgAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">bfWIuWLE40K+T+pk0RXEqwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[3]" type="UMLOperation" guid="ofuh0cMNuU2phqauwnqldgAA">
+<XPD:ATTR name="Name" type="string">initEKF</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="zkCSB2H6ZEOuW9OsG7GSTAAA">
+<XPD:ATTR name="Name" type="string">a</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">ofuh0cMNuU2phqauwnqldgAA</XPD:REF>
+<XPD:REF name="Type_">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="TLXJwQgJwkG9bVJNW/mhzAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">zkCSB2H6ZEOuW9OsG7GSTAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="0ew/xmsQskWAhepYhle4LQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">zkCSB2H6ZEOuW9OsG7GSTAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="PT8udOK6JEagZOIYi3bgTgAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">ofuh0cMNuU2phqauwnqldgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[4]" type="UMLOperation" guid="WpYjP+YM40a/NSEhURwYhwAA">
+<XPD:ATTR name="Name" type="string">updateArmorsNum</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="jjQKxPKlVEOgOOxNvIbSjgAA">
+<XPD:ATTR name="Name" type="string">a</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">WpYjP+YM40a/NSEhURwYhwAA</XPD:REF>
+<XPD:REF name="Type_">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="fJo1BqLeC0qMi0znax6jcAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">jjQKxPKlVEOgOOxNvIbSjgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="So/F750dAU+WUcaAYOPEJQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">jjQKxPKlVEOgOOxNvIbSjgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="bUt4ayRlXUOpYFq6yIydvAAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">WpYjP+YM40a/NSEhURwYhwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[5]" type="UMLOperation" guid="CFWvjQehuE2nrtN4bIi/ZgAA">
+<XPD:ATTR name="Name" type="string">handleArmorJump</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="Y9vEhfmGGUuCTJhYVS0uUwAA">
+<XPD:ATTR name="Name" type="string">a</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">CFWvjQehuE2nrtN4bIi/ZgAA</XPD:REF>
+<XPD:REF name="Type_">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="KnFI1ICNn0i6vRjJC3ilGQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">Y9vEhfmGGUuCTJhYVS0uUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="UfWtrU6zF0yIl9xyBqoU4AAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">Y9vEhfmGGUuCTJhYVS0uUwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="k5TcDPPPt0uVaN8VDfiFdwAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">CFWvjQehuE2nrtN4bIi/ZgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[6]" type="UMLOperation" guid="Codr9v1XXUyP4V6DGZfmHgAA">
+<XPD:ATTR name="Name" type="string">orientationToYaw</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="ZYTltyPTYke9PO4RspJ3kQAA">
+<XPD:ATTR name="Name" type="string">q</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">geometry_msgs::msg::Quaternion</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">Codr9v1XXUyP4V6DGZfmHgAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="wGDOd9UJEUqU7j3AkkCoGQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">ZYTltyPTYke9PO4RspJ3kQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="+5GzAkNdoEiDotjUbtLwYAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">ZYTltyPTYke9PO4RspJ3kQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="8F3wkBcjR0a7tnc3yDheUQAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">Codr9v1XXUyP4V6DGZfmHgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[7]" type="UMLOperation" guid="Fp+pbXWd2EGNHaoji2emogAA">
+<XPD:ATTR name="Name" type="string">getArmorPositionFromState</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="YKB74klzTka2WmA+DSJiiwAA">
+<XPD:ATTR name="Name" type="string">x</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::VectorXd</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">Fp+pbXWd2EGNHaoji2emogAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="UiUSxtbMdk+ToWLlo8uUwQAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">YKB74klzTka2WmA+DSJiiwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="83miIGtyekidyQL9QfuRAgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">YKB74klzTka2WmA+DSJiiwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="kl2UMaRHE0O5cFC3PKlM8QAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::Vector3d</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">Fp+pbXWd2EGNHaoji2emogAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Attributes" type="integer">18</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="JaqUFTXmF0KcQ0BvRd2AeAAA">
+<XPD:ATTR name="Name" type="string">ekf</XPD:ATTR>
+<XPD:REF name="Type_">9IgN3y1cFEmoIlXiRokkUgAA</XPD:REF>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="ElrLGa7gR0+c0sTyGiJWogAA">
+<XPD:ATTR name="Name" type="string">tracking_thres</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="PUivlQgE1ESxza3vkWowMgAA">
+<XPD:ATTR name="Name" type="string">lost_thres</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="mTE5/i9sGUazASJfnfchiAAA">
+<XPD:ATTR name="Name" type="string">tracker_state</XPD:ATTR>
+<XPD:REF name="Type_">2wEmGPkDuEeXOYoQlRuMaQAA</XPD:REF>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="3RMWeZOQS0WQkewer24agAAA">
+<XPD:ATTR name="Name" type="string">tracked_id</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::string</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="dUzXADrALkOqYW2uTMbCNQAA">
+<XPD:ATTR name="Name" type="string">tracked_armor</XPD:ATTR>
+<XPD:REF name="Type_">CCY83Qql20OYqmANRuZuyAAA</XPD:REF>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="k5sVN41usEm3TE6KShlc6wAA">
+<XPD:ATTR name="Name" type="string">tracked_armors_num</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">ArmorsNum</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[7]" type="UMLAttribute" guid="cEcZb3A+FEi1Ywn1+U8ywwAA">
+<XPD:ATTR name="Name" type="string">info_position_diff</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[8]" type="UMLAttribute" guid="vpxojbZ4aE6yUGl9AZhezwAA">
+<XPD:ATTR name="Name" type="string">info_yaw_diff</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[9]" type="UMLAttribute" guid="C7DqJtFFr06AFutPOsZ2qQAA">
+<XPD:ATTR name="Name" type="string">measurement</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::VectorXd</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[10]" type="UMLAttribute" guid="m39xjXJCUkSGiu5PmPWiOAAA">
+<XPD:ATTR name="Name" type="string">target_state</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Eigen::VectorXd</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[11]" type="UMLAttribute" guid="myBWbAZF2UClmdGLKTQHCAAA">
+<XPD:ATTR name="Name" type="string">dz</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[12]" type="UMLAttribute" guid="giA3c9x2hUWQm3cCBgOA+AAA">
+<XPD:ATTR name="Name" type="string">another_r</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[13]" type="UMLAttribute" guid="2u74N/3NYECYP4qnUo1qaQAA">
+<XPD:ATTR name="Name" type="string">max_match_distance_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[14]" type="UMLAttribute" guid="1TyDtjGilEmjc1A2VU02jwAA">
+<XPD:ATTR name="Name" type="string">max_match_yaw_diff_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[15]" type="UMLAttribute" guid="qVqzJX1uLkmOYyu2YzamoAAA">
+<XPD:ATTR name="Name" type="string">detect_count_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[16]" type="UMLAttribute" guid="2FUzAqBSd0ihHW3sJ2quhwAA">
+<XPD:ATTR name="Name" type="string">lost_count_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[17]" type="UMLAttribute" guid="naz+T4clO0u9YcEDGdsQSwAA">
+<XPD:ATTR name="Name" type="string">last_yaw_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">1jpHbqt+6EezC5qJItkdRAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[8]" type="UMLClass" guid="EFM2TQ10+0mXnjnqjubIcgAA">
+<XPD:ATTR name="Name" type="string">ArmorTrackerNode</XPD:ATTR>
+<XPD:REF name="Namespace">pSotP1fvG0y3BAnDjLB0QgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">ddnc44cuwkq/U0fZaG8wxAAA</XPD:REF>
+<XPD:REF name="Views[1]">TuJmdlytzkahCc1C1mlRWwAA</XPD:REF>
+<XPD:REF name="Views[2]">+rfflzvcQEqaw26L5CMtGAAA</XPD:REF>
+<XPD:REF name="Views[3]">fDiZX5W1KkevJrY58eUV0AAA</XPD:REF>
+<XPD:ATTR name="#Operations" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="5iIhVhRU6kK+uIqccC0pOAAA">
+<XPD:ATTR name="Name" type="string">ArmorTrackerNode</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">create</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="SlV1lUS+pECyLARwPJemzgAA">
+<XPD:ATTR name="Name" type="string">options</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::NodeOptions</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">5iIhVhRU6kK+uIqccC0pOAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="zkAV8QfW3UOMPaYh1gG+LgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">SlV1lUS+pECyLARwPJemzgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="wa2Nx322PkmUARoRcI1oLAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">SlV1lUS+pECyLARwPJemzgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[1]" type="UMLOperation" guid="L/CLKTIi6EaMWup2CwV98QAA">
+<XPD:ATTR name="Name" type="string">armorsCallback</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="Gy7qmIdF+UWNqY6S2bXkzQAA">
+<XPD:ATTR name="Name" type="string">armors_ptr</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">auto_aim_interfaces::msg::Armors::SharedPtr</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">L/CLKTIi6EaMWup2CwV98QAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="DwRh+Wbqjk+6yjZTJw8HKgAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">Gy7qmIdF+UWNqY6S2bXkzQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="RN1ujM2Emk277/YxXWVadAAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">L/CLKTIi6EaMWup2CwV98QAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Operations[2]" type="UMLOperation" guid="klCMtu9q5EarnyhYglSmnAAA">
+<XPD:ATTR name="Name" type="string">publishMarkers</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="xFdZinY1ckW2eE0us63MXQAA">
+<XPD:ATTR name="Name" type="string">target_msg</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">auto_aim_interfaces::msg::Target</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">klCMtu9q5EarnyhYglSmnAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="+jEZ6TlTFEKIZ3PPYMBkSAAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppConst</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">True</XPD:ATTR>
+<XPD:REF name="TaggedModel">xFdZinY1ckW2eE0us63MXQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="oP3rYkkb60meKZnKqy3klwAA">
+<XPD:ATTR name="ProfileName" type="string">Cpp</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">CppPointer</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">&amp;</XPD:ATTR>
+<XPD:REF name="TaggedModel">xFdZinY1ckW2eE0us63MXQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="Parameters[1]" type="UMLParameter" guid="kFVR6z78pUKwIq/Zn6Z3igAA">
+<XPD:ATTR name="Name" type="string">return</XPD:ATTR>
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">void</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">klCMtu9q5EarnyhYglSmnAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Attributes" type="integer">23</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="KgfpgaB55U+kxCTe8pPq/wAA">
+<XPD:ATTR name="Name" type="string">max_armor_distance_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="yuJ4/wVNpkqY9Gt03+Or3AAA">
+<XPD:ATTR name="Name" type="string">last_time_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Time</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="iPuHDHweoEGYmJwKVLUcCQAA">
+<XPD:ATTR name="Name" type="string">dt_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="HWoAVdrXRka9M158HpTU4AAA">
+<XPD:ATTR name="Name" type="string">s2qxyz_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="WyoyFuQ8a0CQz6UjcrKE4gAA">
+<XPD:ATTR name="Name" type="string">s2qyaw_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="SpR8bJUSLEqU/PGRPgztCQAA">
+<XPD:ATTR name="Name" type="string">s2qr_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="+/SD3rEd7EO6q8cHvfjnmwAA">
+<XPD:ATTR name="Name" type="string">r_xyz_factor</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[7]" type="UMLAttribute" guid="LfNmCrDsGk6OFN1TveWRVwAA">
+<XPD:ATTR name="Name" type="string">r_yaw</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[8]" type="UMLAttribute" guid="6qycgA8o9Eq+qflLgKmw8AAA">
+<XPD:ATTR name="Name" type="string">lost_time_thres_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[9]" type="UMLAttribute" guid="701wLtoNDkC2EM7alIqbqQAA">
+<XPD:ATTR name="Name" type="string">tracker_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::unique_ptr&lt;Tracker&gt;</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[10]" type="UMLAttribute" guid="tJqMZjo+10ew5FiBiE9POAAA">
+<XPD:ATTR name="Name" type="string">reset_tracker_srv_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Service&lt;std_srvs::srv::Trigger&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[11]" type="UMLAttribute" guid="HQR0IV0RCEqK/rH9LZ+eugAA">
+<XPD:ATTR name="Name" type="string">target_frame_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::string</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[12]" type="UMLAttribute" guid="o6YX4x0BcEOnN6cBzVnRGAAA">
+<XPD:ATTR name="Name" type="string">tf2_buffer_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::shared_ptr&lt;tf2_ros::Buffer&gt;</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[13]" type="UMLAttribute" guid="RYh9g02Ud0KvW3q1VhYAjgAA">
+<XPD:ATTR name="Name" type="string">tf2_listener_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::shared_ptr&lt;tf2_ros::TransformListener&gt;</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[14]" type="UMLAttribute" guid="R4VtLjzzzkaxa7hADGXBvwAA">
+<XPD:ATTR name="Name" type="string">armors_sub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">message_filters::Subscriber&lt;auto_aim_interfaces::msg::Armors&gt;</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[15]" type="UMLAttribute" guid="X1lx6cNlcEWGOm5MbkPOBwAA">
+<XPD:ATTR name="Name" type="string">tf2_filter_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">std::shared_ptr&lt;tf2_filter&gt;</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[16]" type="UMLAttribute" guid="ynRXYTXUJ0+MVuSllBdTVQAA">
+<XPD:ATTR name="Name" type="string">info_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Publisher&lt;auto_aim_interfaces::msg::TrackerInfo&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[17]" type="UMLAttribute" guid="b6GhNa8RekOLEJFssr0r5QAA">
+<XPD:ATTR name="Name" type="string">target_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Publisher&lt;auto_aim_interfaces::msg::Target&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[18]" type="UMLAttribute" guid="kmE017IXaEa9W5OGC1dHXgAA">
+<XPD:ATTR name="Name" type="string">position_marker_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">visualization_msgs::msg::Marker</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[19]" type="UMLAttribute" guid="mMVCia1pT0OaWFiTfJZ5uAAA">
+<XPD:ATTR name="Name" type="string">linear_v_marker_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">visualization_msgs::msg::Marker</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[20]" type="UMLAttribute" guid="pEFx5bGufk+PQ4Id/WTxTwAA">
+<XPD:ATTR name="Name" type="string">angular_v_marker_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">visualization_msgs::msg::Marker</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[21]" type="UMLAttribute" guid="HbiluMFZlEKtSJgVqHdfcQAA">
+<XPD:ATTR name="Name" type="string">armor_marker_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">visualization_msgs::msg::Marker</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[22]" type="UMLAttribute" guid="b2tFrETLckmiA8ajszGAcAAA">
+<XPD:ATTR name="Name" type="string">marker_pub_</XPD:ATTR>
+<XPD:ATTR name="Visibility" type="UMLVisibilityKind">vkPrivate</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">rclcpp::Publisher&lt;visualization_msgs::msg::MarkerArray&gt;::SharedPtr</XPD:ATTR>
+<XPD:REF name="Owner">EFM2TQ10+0mXnjnqjubIcgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:BODY>
+</XPD:PROJECT>
